@@ -2,6 +2,8 @@ name: Inline CSS for E-Mail
 description: 
 projects:
   - actionmailer_inline_css
+  - css_inline
+  - css_inline-rails
   - incurve
   - inline-style
   - inline_styles
