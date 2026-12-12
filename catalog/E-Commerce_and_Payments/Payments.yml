@@ -9,6 +9,7 @@ projects:
   - gmo
   - mundipagg
   - pagseguro_v2
+  - paymos
   - paypal-express
   - paypal-sdk-invoice
   - paypal_adaptive
