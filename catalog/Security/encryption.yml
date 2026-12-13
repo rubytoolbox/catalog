@@ -7,6 +7,7 @@ projects:
   - bcrypt
   - crypt_keeper
   - encrypted_strings
+  - ff1
   - jmckible/lucifer
   - liboqs
   - lockbox
