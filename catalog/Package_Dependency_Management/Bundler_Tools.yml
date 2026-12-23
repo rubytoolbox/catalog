@@ -4,6 +4,7 @@ projects:
   - appraisal
   - bundler-auto-update
   - bundler-console
+  - gemxray
   - guard-bundler
   - noexec
   - rubygems-bundler
