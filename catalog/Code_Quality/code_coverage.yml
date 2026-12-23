@@ -12,6 +12,7 @@ projects:
   - minitest-cc
   - oyencov
   - rcov
+  - ripr
   - simplecov
   - single_cov
   - undercover
