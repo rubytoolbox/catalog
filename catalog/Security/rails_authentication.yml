@@ -24,5 +24,6 @@ projects:
   - sorcery
   - switch_user
   - technoweenie/restful-authentication
+  - udibo-oauth2
   - userbin
   - webauthn
